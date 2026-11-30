@@ -35,7 +35,8 @@
   ],
   "colorHex": {
    "palo rosa": "#f4a4c0",
-   "calipso": "#f4a4c0"
+   "calipso": "#f4a4c0",
+   "verde": "#263e0f"
   },
   "badges": [
    "Nuevo",
@@ -96,6 +97,55 @@
   ]
  },
  "products": [
+  {
+   "id": "pmx3pyxl3",
+   "soldOut": false,
+   "name": "ÍDOLO CAMISA SECAO RAPIDO HOMBRE",
+   "code": "SG-67",
+   "price": 10500,
+   "dozen": 9500,
+   "pack": 9200,
+   "packQty": 48,
+   "minU": 3,
+   "dozenQty": 12,
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "category": "Hombre",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL",
+    "XXXL"
+   ],
+   "colors": [
+    "Negro",
+    "Verde",
+    "Gris",
+    "Camel",
+    "Caqui",
+    "Azul marino",
+    "Verde botella"
+   ],
+   "badge": "",
+   "chart": "",
+   "titleColor": "#9a6f00",
+   "low": false,
+   "lowText": "",
+   "desc": "• MARCA IDOLO\n• MATERIAL SECADO RAPIDO \n• CON RESPIRADOR EN LA ESPALDA",
+   "imgs": [
+    "fotos/pmx3pyxl3-mx3pz11t-0.jpg",
+    "fotos/pmx3pyxl3-mx3pz11t-1.jpg",
+    "fotos/pmx3pyxl3-mx3pz11t-2.jpg"
+   ],
+   "imgCol": [
+    "",
+    "",
+    ""
+   ]
+  },
   {
    "id": "pmx3im45j",
    "soldOut": false,
