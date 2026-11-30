@@ -820,9 +820,11 @@ const standalone=()=>!window.claude;
 const b64=t=>btoa(unescape(encodeURIComponent(t)));
 const GH={
   br:'main',
-  tok(){try{return localStorage.getItem('gh-token')||''}catch(e){return ''}},
-  setTok(t){try{t?localStorage.setItem('gh-token',t):localStorage.removeItem('gh-token')}catch(e){}},
-  repo(){const m=location.hostname.match(/^([^.]+)\.github\.io$/);const seg=location.pathname.split('/').filter(Boolean)[0]||'';let o=m?m[1]:'',r=(seg&&!/\.html?$/i.test(seg))?seg:(m?o+'.github.io':'');try{const ov=JSON.parse(localStorage.getItem('gh-repo')||'null');if(ov&&ov.o&&ov.r){o=ov.o;r=ov.r}}catch(e){}return{o,r}},
+  isGh(){return /^([^.]+)\.github\.io$/.test(location.hostname)},
+  key(){const r=GH.repo();return 'gh-token@'+(r.o+'/'+r.r).toLowerCase()},
+  tok(){try{return localStorage.getItem(GH.key())||''}catch(e){return ''}},
+  setTok(t){try{t?localStorage.setItem(GH.key(),t):localStorage.removeItem(GH.key())}catch(e){}},
+  repo(){const m=location.hostname.match(/^([^.]+)\.github\.io$/);const seg=location.pathname.split('/').filter(Boolean)[0]||'';let o=m?m[1]:'',r=(seg&&!/\.html?$/i.test(seg))?seg:(m?o+'.github.io':'');if(!m){try{const ov=JSON.parse(localStorage.getItem('gh-repo')||'null');if(ov&&ov.o&&ov.r){o=ov.o;r=ov.r}}catch(e){}}return{o,r}},
   hdr(extra){return Object.assign({'Accept':'application/vnd.github+json','Authorization':'Bearer '+GH.tok(),'X-GitHub-Api-Version':'2022-11-28'},extra||{})},
   async api(p,opt){opt=opt||{};const rr=GH.repo();const res=await fetch('https://api.github.com/repos/'+rr.o+'/'+rr.r+p,{method:opt.method||'GET',headers:GH.hdr(opt.body?{'Content-Type':'application/json'}:null),body:opt.body});if(!res.ok){const e=new Error('GH '+res.status);e.status=res.status;throw e}return res.status===204?null:res.json()},
   async sha(p){try{return (await GH.api('/contents/'+p+'?ref='+encodeURIComponent(GH.br))).sha}catch(e){if(e.status===404)return null;throw e}},
@@ -897,7 +899,8 @@ const A={
     const bad=t=>{e.textContent=t;e.hidden=false};
     if(!tok){bad('Pega tu código de acceso.');return}
     if(rp.length!==2||!rp[0]||!rp[1]){bad('Escribe el repositorio como usuario/nombre.');return}
-    try{localStorage.setItem('gh-repo',JSON.stringify({o:rp[0],r:rp[1]}))}catch(_){}
+    if(GH.isGh()){const d=GH.repo();if(rp[0].toLowerCase()!==d.o.toLowerCase()||rp[1].toLowerCase()!==d.r.toLowerCase()){bad('Este catálogo está en '+d.o+'/'+d.r+'. Escribe exactamente eso en el repositorio.');return}}
+    else{try{localStorage.setItem('gh-repo',JSON.stringify({o:rp[0],r:rp[1]}))}catch(_){}}
     GH.setTok(tok);e.hidden=true;const b=document.querySelector('[data-a=logingo]');b.disabled=true;b.textContent='Entrando…';
     try{await enterAdmin();S.sheet={t:'admin'};renderSheet();toast('Modo administrador activado')}catch(x){GH.setTok('');bad(ghErr(x));b.disabled=false;b.textContent='Entrar'}},
   logout(){GH.setTok('');S.isAdmin=false;S.sheet=null;renderSheet();renderTop();toast('Sesión cerrada')},
