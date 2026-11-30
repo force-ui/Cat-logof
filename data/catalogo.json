@@ -1,0 +1,516 @@
+{
+ "config": {
+  "storeName": "FORCE",
+  "whatsapp": "+56983122718",
+  "currency": "$",
+  "bannerTitle": "FORCE",
+  "bannerText": "Elige tus prendas y envía tu pedido directo por WhatsApp a tu asesor de venta ",
+  "promo": "VENTAS POR MAYOR DESDE 3 UNIDADES DEL MISMO PRODUCTO ",
+  "unitPrices": true,
+  "categories": [
+   "Hombre",
+   "Mujer",
+   "Niños",
+   "Accesorios"
+  ],
+  "contacts": [
+   {
+    "name": "BASCUÑAN - ELENA ",
+    "number": "+56983122718"
+   },
+   {
+    "name": "ALAMEDA- CECILIO",
+    "number": "+56949910914"
+   },
+   {
+    "name": "FORCELIMITADA- ROXANA ",
+    "number": "+56983122718"
+   },
+   {
+    "name": "FORC ",
+    "number": "+56957546794"
+   }
+  ],
+  "colorHex": {
+   "palo rosa": "#f4a4c0",
+   "calipso": "#f4a4c0"
+  },
+  "badges": [
+   "Nuevo",
+   "Oferta",
+   "Liquidación",
+   "Más vendido"
+  ],
+  "heroPos": "center",
+  "heroImg": "fotos/portada-mx3cx7vz.jpg",
+  "heroBtn": "Ver colección",
+  "theme": {
+   "on": true,
+   "preset": "dorado",
+   "bg": "#fbf8f1",
+   "fg": "#1c1710",
+   "btn": "#1c1710",
+   "accent": "#9a6f00",
+   "hero": "#1c1710"
+  },
+  "socialList": [
+   {
+    "k": "tiktok",
+    "v": "www.tiktok.com/@forcelimitada"
+   }
+  ],
+  "sizeCharts": [
+   {
+    "id": "c1",
+    "name": "Tabla de tallas",
+    "note": "Medidas en cm. Pueden variar 1 o 2 cm.",
+    "cols": [
+     "Talla",
+     "Ancho "
+    ],
+    "rows": [
+     [
+      "40",
+      "20"
+     ],
+     [
+      "42",
+      "22"
+     ],
+     [
+      "44",
+      "24"
+     ],
+     [
+      "46",
+      "26"
+     ],
+     [
+      "48",
+      "28"
+     ]
+    ]
+   }
+  ]
+ },
+ "products": [
+  {
+   "id": "pmx0p5ftq",
+   "soldOut": false,
+   "name": "PVP SHORT",
+   "code": "10175",
+   "price": 13500,
+   "dozen": 12000,
+   "pack": 11800,
+   "packQty": 54,
+   "minU": 3,
+   "dozenQty": 9,
+   "midType": "paquete",
+   "midSur": true,
+   "midEleg": false,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [],
+   "badge": "",
+   "titleColor": "#9a6f00",
+   "low": false,
+   "lowText": "",
+   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE DE (9 UND)  2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE DE 54 UND, VIENEN 6 PAQUETES DE 9",
+   "imgs": [
+    "fotos/pmx0p5ftq-mx3cx7vz-0.jpg"
+   ],
+   "imgCol": [
+    ""
+   ],
+   "chart": "c1"
+  },
+  {
+   "id": "pmx0krqes",
+   "soldOut": false,
+   "name": "SHORT HOMBRE",
+   "code": "10173",
+   "price": 13500,
+   "dozen": 12000,
+   "pack": 11800,
+   "packQty": 54,
+   "minU": 3,
+   "dozenQty": 9,
+   "midType": "paquete",
+   "midSur": true,
+   "midEleg": false,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [],
+   "badge": "Nuevo",
+   "low": true,
+   "lowText": "",
+   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 2 40, 2 42, 2 44, 1 46, 1 48, 1 50 ( 9 UNIDADES)\n\n•POR EMBALAJE VIENEN 54 UND ( 6 PAQUETES DE 9)",
+   "imgs": [
+    "fotos/pmx0krqes-mx3cx7vz-0.jpg"
+   ],
+   "imgCol": [
+    ""
+   ]
+  },
+  {
+   "id": "pmx0e6u8h",
+   "soldOut": false,
+   "name": "SHORT",
+   "code": "10142",
+   "price": 13500,
+   "dozen": 12000,
+   "pack": 11800,
+   "packQty": 54,
+   "minU": 3,
+   "dozenQty": 9,
+   "midType": "paquete",
+   "midSur": true,
+   "midEleg": false,
+   "category": "Hombre",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [],
+   "badge": "",
+   "low": false,
+   "lowText": "",
+   "desc": "SHORT",
+   "imgs": [
+    "fotos/pmx0e6u8h-mx3cx7vz-0.jpg"
+   ],
+   "imgCol": [
+    ""
+   ]
+  },
+  {
+   "id": "pmvhb2i1b",
+   "soldOut": false,
+   "name": "CORTAVIENTO MALLA COD.02",
+   "price": 9000,
+   "dozen": 8500,
+   "pack": 8000,
+   "packQty": 48,
+   "minU": 3,
+   "dozenQty": 12,
+   "category": "Mujer",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "colors": [
+    "Negro",
+    "Turquesa",
+    "Beige",
+    "Menta",
+    "Lila",
+    "Morado",
+    "Mostaza",
+    "Fucsia",
+    "Palo rosa",
+    "Calipso"
+   ],
+   "badge": "",
+   "desc": "CONFECCIÓN PERUANA, malla, desmontable el gorro, ajustable en la cintura",
+   "imgs": [
+    "fotos/pmvhb2i1b-mx3cx7vz-0.jpg",
+    "fotos/pmvhb2i1b-mx3cx7vz-1.jpg"
+   ],
+   "imgCol": [
+    "",
+    ""
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": "02"
+  },
+  {
+   "id": "pmvhaoowd",
+   "soldOut": false,
+   "name": "CORTAVIENTO MALLA COD.01",
+   "price": 9000,
+   "dozen": 8500,
+   "pack": 8000,
+   "packQty": 48,
+   "minU": 3,
+   "dozenQty": 12,
+   "category": "Hombre",
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "colors": [
+    "Negro",
+    "Plomo",
+    "Azul",
+    "Azul rey",
+    "Terracota",
+    "Verde botella",
+    "Verde limón",
+    "Mostaza",
+    "Rojo",
+    "Burdeo",
+    "Acero",
+    "Petróleo",
+    "Azul marino"
+   ],
+   "badge": "",
+   "desc": "CORTAVIENTO DE PERÚ, malla, impermeabilidad, desmontable el gorro",
+   "imgs": [
+    "fotos/pmvhaoowd-mx3cx7vz-0.jpg",
+    "fotos/pmvhaoowd-mx3cx7vz-1.jpg"
+   ],
+   "imgCol": [
+    "",
+    ""
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": "01"
+  },
+  {
+   "id": "pmvg6xl2w",
+   "soldOut": false,
+   "name": "JEANS PVP  COD.10137",
+   "price": 12500,
+   "dozen": 10000,
+   "pack": 9500,
+   "packQty": 54,
+   "minU": 3,
+   "dozenQty": 9,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [],
+   "badge": "Oferta",
+   "desc": "MARCA PVP, semi pitillo, rasgado, elasticado",
+   "imgs": [
+    "fotos/pmvg6xl2w-mx3cx7vz-0.jpg",
+    "fotos/pmvg6xl2w-mx3cx7vz-1.jpg"
+   ],
+   "imgCol": [
+    "",
+    ""
+   ],
+   "midType": "paquete",
+   "midSur": true,
+   "midEleg": true,
+   "code": "10137"
+  },
+  {
+   "id": "pmvg6tyo9",
+   "soldOut": false,
+   "name": "JEANS PVP COD. 10110",
+   "price": 12500,
+   "dozen": 10000,
+   "pack": 9500,
+   "packQty": 54,
+   "minU": 3,
+   "dozenQty": 9,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [],
+   "badge": "Oferta",
+   "desc": "MARCA PVP, elasticado, flare",
+   "imgs": [
+    "fotos/pmvg6tyo9-mx3cx7vz-0.jpg",
+    "fotos/pmvg6tyo9-mx3cx7vz-1.jpg"
+   ],
+   "imgCol": [
+    "",
+    ""
+   ],
+   "midType": "paquete",
+   "midSur": true,
+   "midEleg": true,
+   "code": "10110"
+  },
+  {
+   "id": "pmvg6h0wt",
+   "soldOut": false,
+   "name": "JEANS PVP COD. 10109",
+   "price": 12500,
+   "dozen": 10000,
+   "pack": 9500,
+   "packQty": 54,
+   "minU": 3,
+   "dozenQty": 9,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [],
+   "badge": "Oferta",
+   "desc": "MARCA PVP, elasticado, flare",
+   "imgs": [
+    "fotos/pmvg6h0wt-mx3cx7vz-0.jpg",
+    "fotos/pmvg6h0wt-mx3cx7vz-1.jpg"
+   ],
+   "imgCol": [
+    "",
+    ""
+   ],
+   "midType": "paquete",
+   "midSur": true,
+   "midEleg": true,
+   "code": "10109"
+  },
+  {
+   "id": "pmvg5yxq3",
+   "soldOut": false,
+   "name": "JOGGER PUÑO",
+   "price": 11500,
+   "dozen": 11000,
+   "pack": 10500,
+   "packQty": 48,
+   "minU": 3,
+   "dozenQty": 12,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [
+    "Negro",
+    "Gris oscuro",
+    "Camel",
+    "Caqui",
+    "Verde militar"
+   ],
+   "badge": "",
+   "desc": "MARCA I-RUN, puño, cargo, material de gabardina",
+   "imgs": [
+    "fotos/pmvg5yxq3-mx3cx7vz-0.jpg",
+    "fotos/pmvg5yxq3-mx3cx7vz-1.jpg"
+   ],
+   "imgCol": [
+    "",
+    "Gris oscuro"
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": ""
+  },
+  {
+   "id": "pmvcnmwvj",
+   "soldOut": false,
+   "name": "JOGGER MILITAR COD. BP7002AM",
+   "price": 12000,
+   "dozen": 11000,
+   "pack": 10500,
+   "packQty": 48,
+   "minU": 3,
+   "dozenQty": 12,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [
+    "VERDE 1",
+    "GRIS 2",
+    "NEGRO 3"
+   ],
+   "badge": "",
+   "desc": "MARCA I-RUN, camuflado, puño, cargo",
+   "imgs": [
+    "fotos/pmvcnmwvj-mx3cx7vz-0.jpg",
+    "fotos/pmvcnmwvj-mx3cx7vz-1.jpg"
+   ],
+   "imgCol": [
+    "",
+    ""
+   ],
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "code": "BP7002AM"
+  },
+  {
+   "id": "pmvchsol1",
+   "soldOut": false,
+   "name": "JEANS PVP HOMBRE COD. 10050",
+   "price": 12500,
+   "dozen": 10000,
+   "pack": 9500,
+   "packQty": 54,
+   "minU": 3,
+   "dozenQty": 9,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [],
+   "badge": "Oferta",
+   "desc": "MARCA PVP, CARGO, SEMI ELASTICADO",
+   "imgs": [
+    "fotos/pmvchsol1-mx3cx7vz-0.jpg",
+    "fotos/pmvchsol1-mx3cx7vz-1.jpg"
+   ],
+   "imgCol": [
+    "",
+    ""
+   ],
+   "midType": "paquete",
+   "midSur": true,
+   "midEleg": true,
+   "code": "10050"
+  }
+ ]
+}
