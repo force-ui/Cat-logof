@@ -36,7 +36,14 @@
   "colorHex": {
    "palo rosa": "#f4a4c0",
    "calipso": "#f4a4c0",
-   "verde": "#263e0f"
+   "verde": "#263e0f",
+   "lila": "#864ffe",
+   "violeta": "#864ffe",
+   "api": "#9e6177",
+   "beish": "#f3e8c2",
+   "negro": "#f3e8c2",
+   "gris azulado": "#d3e2ff",
+   "burdeo": "#962f00"
   },
   "badges": [
    "Nuevo",
@@ -737,7 +744,7 @@
   {
    "id": "pmvhb2i1b",
    "soldOut": false,
-   "name": "CORTAVIENTO MALLA COD.02",
+   "name": "CORTAVIENTO MALLA DE MUJER",
    "price": 9000,
    "dozen": 8500,
    "pack": 8000,
@@ -753,36 +760,47 @@
     "XXL"
    ],
    "colors": [
-    "Negro",
-    "Turquesa",
-    "Beige",
-    "Menta",
-    "Lila",
+    "Violeta",
     "Morado",
+    "Api",
     "Mostaza",
-    "Fucsia",
-    "Palo rosa",
-    "Calipso"
+    "Celeste",
+    "Turquesa",
+    "Rosado",
+    "Menta",
+    "beige",
+    "Negro",
+    "Rosa pastel",
+    "Rojo",
+    "Gris azulado",
+    "Lila",
+    "Fucsia"
    ],
    "badge": "",
-   "desc": "CONFECCIÓN PERUANA, malla, desmontable el gorro, ajustable en la cintura",
+   "desc": "CONFECCIÓN PERUANA • impermeable por fuera y malla por dentro • gorro desmontable • reguladores en la cintura",
    "imgs": [
-    "fotos/pmvhb2i1b-mx3cx7vz-0.jpg",
-    "fotos/pmvhb2i1b-mx3cx7vz-1.jpg"
+    "fotos/pmvhb2i1b-mx6irlbt-0.jpg",
+    "fotos/pmvhb2i1b-mx6irlbt-1.jpg",
+    "fotos/pmvhb2i1b-mx6irlbt-2.jpg"
    ],
    "imgCol": [
+    "",
     "",
     ""
    ],
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "02"
+   "code": "02",
+   "chart": "",
+   "titleColor": "",
+   "low": false,
+   "lowText": ""
   },
   {
    "id": "pmvhaoowd",
    "soldOut": false,
-   "name": "CORTAVIENTO MALLA COD.01",
+   "name": "CORTAVIENTO MALLA HOMBRE",
    "price": 9000,
    "dozen": 8500,
    "pack": 8000,
@@ -798,34 +816,38 @@
     "XXL"
    ],
    "colors": [
-    "Negro",
-    "Plomo",
+    "Azul marino",
+    "Mostaza",
+    "Gris oscuro",
+    "Petróleo",
     "Azul",
     "Azul rey",
     "Terracota",
-    "Verde botella",
-    "Verde limón",
-    "Mostaza",
-    "Rojo",
+    "Verde militar",
     "Burdeo",
-    "Acero",
-    "Petróleo",
-    "Azul marino"
+    "Caqui",
+    "Verde limón"
    ],
    "badge": "",
-   "desc": "CORTAVIENTO DE PERÚ, malla, impermeabilidad, desmontable el gorro",
+   "desc": "CORTAVIENTO DE PERÚ • por fuera impermeable y por dentro con malla • gorro desmontable • regulador en la cintura",
    "imgs": [
-    "fotos/pmvhaoowd-mx3cx7vz-0.jpg",
-    "fotos/pmvhaoowd-mx3cx7vz-1.jpg"
+    "fotos/pmvhaoowd-mx6irlbt-0.jpg",
+    "fotos/pmvhaoowd-mx6irlbt-1.jpg",
+    "fotos/pmvhaoowd-mx6irlbt-2.jpg"
    ],
    "imgCol": [
+    "",
     "",
     ""
    ],
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "01"
+   "code": "01",
+   "chart": "c1",
+   "titleColor": "",
+   "low": false,
+   "lowText": ""
   },
   {
    "id": "pmvg6xl2w",
