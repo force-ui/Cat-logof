@@ -41,9 +41,10 @@
    "violeta": "#864ffe",
    "api": "#9e6177",
    "beish": "#f3e8c2",
-   "negro": "#f3e8c2",
+   "negro": "#000000",
    "gris azulado": "#d3e2ff",
-   "burdeo": "#962f00"
+   "burdeo": "#962f00",
+   "turquesa": "#033f00"
   },
   "badges": [
    "Nuevo",
@@ -104,6 +105,49 @@
   ]
  },
  "products": [
+  {
+   "id": "pmx94g33k",
+   "soldOut": false,
+   "name": "IDOLO CAMISA SECADO RAPIDO MUJER",
+   "code": "SG-51",
+   "price": 10000,
+   "dozen": 9500,
+   "pack": 9000,
+   "packQty": 48,
+   "minU": 3,
+   "dozenQty": 12,
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "category": "Mujer",
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "Negro",
+    "Turquesa",
+    "Azul marino",
+    "Arena"
+   ],
+   "badge": "",
+   "chart": "",
+   "titleColor": "",
+   "low": false,
+   "lowText": "",
+   "desc": "MARCA IDOLO\n• tallas completas \n• material secado rapido",
+   "imgs": [
+    "fotos/pmx94g33k-mx94g68h-0.jpg",
+    "fotos/pmx94g33k-mx94g68h-1.jpg",
+    "fotos/pmx94g33k-mx94g68h-2.jpg"
+   ],
+   "imgCol": [
+    "",
+    "",
+    ""
+   ]
+  },
   {
    "id": "pmx3pyxl3",
    "soldOut": false,
