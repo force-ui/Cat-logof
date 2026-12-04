@@ -36,7 +36,7 @@
   "colorHex": {
    "palo rosa": "#f4a4c0",
    "calipso": "#f4a4c0",
-   "verde": "#263e0f",
+   "verde": "#323c0f",
    "lila": "#864ffe",
    "violeta": "#864ffe",
    "api": "#9e6177",
@@ -44,7 +44,8 @@
    "negro": "#000000",
    "gris azulado": "#d3e2ff",
    "burdeo": "#962f00",
-   "turquesa": "#033f00"
+   "turquesa": "#033f00",
+   "verde hierba": "#263e0f"
   },
   "badges": [
    "Nuevo",
@@ -53,7 +54,7 @@
    "Más vendido"
   ],
   "heroPos": "center",
-  "heroImg": "fotos/portada-mx3f5vsj.jpg",
+  "heroImg": "",
   "heroBtn": "Ver colección",
   "theme": {
    "on": true,
@@ -105,6 +106,55 @@
   ]
  },
  "products": [
+  {
+   "id": "pmx9c2ge2",
+   "soldOut": false,
+   "name": "IDOLO SECADO RAPIDO",
+   "code": "SG-05",
+   "price": 10000,
+   "dozen": 9300,
+   "pack": 9000,
+   "packQty": 48,
+   "minU": 3,
+   "dozenQty": 12,
+   "midType": "docena",
+   "midSur": true,
+   "midEleg": true,
+   "category": "Hombre",
+   "sizes": [
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "colors": [
+    "Negro",
+    "Gris",
+    "Arena",
+    "Camel",
+    "Azul marino",
+    "Verde hierba",
+    "Verde"
+   ],
+   "badge": "",
+   "chart": "",
+   "titleColor": "",
+   "low": false,
+   "lowText": "",
+   "desc": "MARCA IDOLO\n• desmontable, con cierre lateral\n• material secado rapido",
+   "imgs": [
+    "fotos/pmx9c2ge2-mx9c2hrj-0.jpg",
+    "fotos/pmx9c2ge2-mx9c2hrj-1.jpg",
+    "fotos/pmx9c2ge2-mx9c2hrj-2.jpg"
+   ],
+   "imgCol": [
+    "",
+    "",
+    ""
+   ]
+  },
   {
    "id": "pmx94g33k",
    "soldOut": false,
