@@ -103,7 +103,16 @@
      ]
     ]
    }
-  ]
+  ],
+  "payments": [],
+  "th": {},
+  "delivery": {
+   "ship": true,
+   "pick": true,
+   "pickAddr": ""
+  },
+  "photoQ": "alta",
+  "hideSold": true
  },
  "products": [
   {
@@ -250,7 +259,7 @@
   {
    "id": "pmx3im45j",
    "soldOut": false,
-   "name": "PVP SHORT JEANS HOMBRE",
+   "name": "SHORT JEANS",
    "code": "10168",
    "price": 13500,
    "dozen": 12000,
@@ -276,7 +285,7 @@
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
+   "desc": "• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
    "imgs": [
     "fotos/pmx3im45j-mx3imfxo-0.jpg",
     "fotos/pmx3im45j-mx3imfxo-1.jpg"
@@ -284,12 +293,13 @@
    "imgCol": [
     "",
     ""
-   ]
+   ],
+   "brand": "PVP"
   },
   {
    "id": "pmx3ii75h",
    "soldOut": false,
-   "name": "PVP SHORT JEANS HOMBRE",
+   "name": "SHORT JEANS",
    "code": "10175",
    "price": 13500,
    "dozen": 12000,
@@ -315,7 +325,7 @@
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
+   "desc": "• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
    "imgs": [
     "fotos/pmx3ii75h-mx3imfxo-0.jpg",
     "fotos/pmx3ii75h-mx3imfxo-1.jpg"
@@ -323,12 +333,13 @@
    "imgCol": [
     "",
     ""
-   ]
+   ],
+   "brand": "PVP"
   },
   {
    "id": "pmx3i978y",
    "soldOut": false,
-   "name": "PVP SHORT HOMBRE JEANS",
+   "name": "SHORT JEANS",
    "code": "10167",
    "price": 13500,
    "dozen": 12000,
@@ -354,7 +365,7 @@
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
+   "desc": "• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
    "imgs": [
     "fotos/pmx3i978y-mx3i98q6-0.jpg",
     "fotos/pmx3i978y-mx3i98q6-1.jpg"
@@ -362,12 +373,13 @@
    "imgCol": [
     "",
     ""
-   ]
+   ],
+   "brand": "PVP"
   },
   {
    "id": "pmx3i4sq6",
    "soldOut": false,
-   "name": "PVP SHORT JEANS HOMBRE",
+   "name": "SHORT JEANS",
    "code": "10173",
    "price": 13500,
    "dozen": 12000,
@@ -393,7 +405,7 @@
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
+   "desc": "• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
    "imgs": [
     "fotos/pmx3i4sq6-mx3i4v55-0.jpg",
     "fotos/pmx3i4sq6-mx3i4v55-1.jpg"
@@ -401,7 +413,8 @@
    "imgCol": [
     "",
     ""
-   ]
+   ],
+   "brand": "PVP"
   },
   {
    "id": "pmx3hzslz",
@@ -1131,7 +1144,7 @@
   {
    "id": "pmvchsol1",
    "soldOut": false,
-   "name": "JEANS PVP HOMBRE COD. 10050",
+   "name": "JEANS CARGO",
    "price": 12500,
    "dozen": 10000,
    "pack": 9500,
@@ -1149,7 +1162,7 @@
    ],
    "colors": [],
    "badge": "Oferta",
-   "desc": "MARCA PVP, CARGO, SEMI ELASTICADO",
+   "desc": "SEMI ELASTICADO • CARGO • TALLA NORMAL",
    "imgs": [
     "fotos/pmvchsol1-mx3cx7vz-0.jpg",
     "fotos/pmvchsol1-mx3cx7vz-1.jpg"
@@ -1161,7 +1174,12 @@
    "midType": "paquete",
    "midSur": true,
    "midEleg": true,
-   "code": "10050"
+   "code": "10050",
+   "brand": "PVP",
+   "chart": "c1",
+   "titleColor": "",
+   "low": false,
+   "lowText": ""
   }
  ]
 }
