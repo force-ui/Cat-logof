@@ -105,7 +105,20 @@
    }
   ],
   "payments": [],
-  "th": {},
+  "th": {
+   "fotos/pmx3pyxl3-mxwjieo3-0.jpg": 1,
+   "fotos/pmx3pyxl3-mxwjieo3-1.jpg": 1,
+   "fotos/pmx3pyxl3-mxwjieo3-2.jpg": 1,
+   "fotos/pmx3pyxl3-mxwjieo3-3.jpg": 1,
+   "fotos/pmvhaoowd-mxwjieo3-0.jpg": 1,
+   "fotos/pmvhaoowd-mxwjieo3-1.jpg": 1,
+   "fotos/pmvhaoowd-mxwjieo3-2.jpg": 1,
+   "fotos/pmvhaoowd-mxwjieo3-3.jpg": 1,
+   "fotos/pmvg5yxq3-mxwjieo3-0.jpg": 1,
+   "fotos/pmvg5yxq3-mxwjieo3-1.jpg": 1,
+   "fotos/pmvcnmwvj-mxwjieo3-0.jpg": 1,
+   "fotos/pmvcnmwvj-mxwjieo3-1.jpg": 1
+  },
   "delivery": {
    "ship": true,
    "pick": true,
@@ -210,7 +223,7 @@
   {
    "id": "pmx3pyxl3",
    "soldOut": false,
-   "name": "ÍDOLO CAMISA SECADO RAPIDO HOMBRE",
+   "name": "CAMISA SECADO RAPIDO",
    "code": "SG-67",
    "price": 10500,
    "dozen": 9500,
@@ -237,24 +250,28 @@
     "Camel",
     "Caqui",
     "Azul marino",
-    "Verde botella"
+    "Verde hierba",
+    "Gris oscuro"
    ],
    "badge": "",
    "chart": "",
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "• MARCA IDOLO\n• MATERIAL SECADO RAPIDO \n• CON RESPIRADOR EN LA ESPALDA",
+   "desc": "MATERIAL SECADO RAPIDO • CON RESPIRADOR EN LA ESPALDA • TALLA NORMAL",
    "imgs": [
-    "fotos/pmx3pyxl3-mx3pz11t-0.jpg",
-    "fotos/pmx3pyxl3-mx3pz11t-1.jpg",
-    "fotos/pmx3pyxl3-mx3pz11t-2.jpg"
+    "fotos/pmx3pyxl3-mxwjieo3-0.jpg",
+    "fotos/pmx3pyxl3-mxwjieo3-1.jpg",
+    "fotos/pmx3pyxl3-mxwjieo3-2.jpg",
+    "fotos/pmx3pyxl3-mxwjieo3-3.jpg"
    ],
    "imgCol": [
-    "",
-    "",
-    ""
-   ]
+    "Gris oscuro",
+    "Gris oscuro",
+    "Gris oscuro",
+    "Gris"
+   ],
+   "brand": "IDOLO"
   },
   {
    "id": "pmx3im45j",
@@ -419,7 +436,7 @@
   {
    "id": "pmx3hzslz",
    "soldOut": false,
-   "name": "PVP SHORT JEANS HOMBRE",
+   "name": "SHORT JEANS",
    "code": "10171",
    "price": 13500,
    "dozen": 12000,
@@ -445,7 +462,7 @@
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
+   "desc": "• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
    "imgs": [
     "fotos/pmx3hzslz-mx3i0kfn-0.jpg",
     "fotos/pmx3hzslz-mx3i0kfn-1.jpg"
@@ -453,12 +470,13 @@
    "imgCol": [
     "",
     ""
-   ]
+   ],
+   "brand": "PVP"
   },
   {
    "id": "pmx3htug0",
    "soldOut": false,
-   "name": "PVP SHORT JEANS HOMBRE",
+   "name": "SHORT JEANS",
    "code": "10162",
    "price": 13500,
    "dozen": 12000,
@@ -484,7 +502,7 @@
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
+   "desc": "• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
    "imgs": [
     "fotos/pmx3htug0-mx3i0kfn-0.jpg",
     "fotos/pmx3htug0-mx3i0kfn-1.jpg"
@@ -492,12 +510,13 @@
    "imgCol": [
     "",
     ""
-   ]
+   ],
+   "brand": "PVP"
   },
   {
    "id": "pmx3hbmp1",
    "soldOut": false,
-   "name": "PVP SHORT JEANS DE HOMBRE",
+   "name": "SHORT JEANS",
    "code": "10178",
    "price": 13500,
    "dozen": 12000,
@@ -523,7 +542,7 @@
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
+   "desc": "• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
    "imgs": [
     "fotos/pmx3hbmp1-mx3hbz65-0.jpg",
     "fotos/pmx3hbmp1-mx3hbz65-1.jpg"
@@ -531,46 +550,8 @@
    "imgCol": [
     "",
     ""
-   ]
-  },
-  {
-   "id": "pmx3h6prm",
-   "soldOut": false,
-   "name": "PVP SHORT JEANS HOMBRE",
-   "code": "10177-1",
-   "price": 13500,
-   "dozen": 12000,
-   "pack": 11500,
-   "packQty": 54,
-   "minU": 3,
-   "dozenQty": 9,
-   "midType": "paquete",
-   "midSur": true,
-   "midEleg": false,
-   "category": "SHORT HOMBRE",
-   "sizes": [
-    "40",
-    "42",
-    "44",
-    "46",
-    "48",
-    "50"
    ],
-   "colors": [],
-   "badge": "",
-   "chart": "",
-   "titleColor": "#9a6f00",
-   "low": false,
-   "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO\n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
-   "imgs": [
-    "fotos/pmx3h6prm-mx3h6tk3-0.jpg",
-    "fotos/pmx3h6prm-mx3h6tk3-1.jpg"
-   ],
-   "imgCol": [
-    "",
-    ""
-   ]
+   "brand": "PVP"
   },
   {
    "id": "pmx3gwpjc",
@@ -682,7 +663,7 @@
    "titleColor": "#9a6f00",
    "low": false,
    "lowText": "",
-   "desc": "PVP, ELASTICADO, SEMI PITILLO \n\n• POR PAQUETE DE 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE DE 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
+   "desc": "• POR PAQUETE DE 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE DE 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
    "imgs": [
     "fotos/pmx3g6kw6-mx3g6myc-0.jpg",
     "fotos/pmx3fqyo8-mx3fr2gf-1.jpg"
@@ -690,7 +671,8 @@
    "imgCol": [
     "Negro",
     "Gris oscuro"
-   ]
+   ],
+   "brand": "PVP"
   },
   {
    "id": "pmx3fqyo8",
@@ -725,45 +707,6 @@
    "imgs": [
     "fotos/pmx3fqyo8-mx3fr2gf-0.jpg",
     "fotos/pmx3fqyo8-mx3fr2gf-1.jpg"
-   ],
-   "imgCol": [
-    "",
-    ""
-   ]
-  },
-  {
-   "id": "pmx3f5sxt",
-   "soldOut": false,
-   "name": "PVP JEANS DE HOMBRE",
-   "code": "10142",
-   "price": 15000,
-   "dozen": 13000,
-   "pack": 12800,
-   "packQty": 54,
-   "minU": 3,
-   "dozenQty": 9,
-   "midType": "paquete",
-   "midSur": true,
-   "midEleg": false,
-   "category": "JEANS DE HOMBRE",
-   "sizes": [
-    "40",
-    "42",
-    "44",
-    "46",
-    "48",
-    "50"
-   ],
-   "colors": [],
-   "badge": "",
-   "chart": "",
-   "titleColor": "#9a6f00",
-   "low": false,
-   "lowText": "",
-   "desc": "MARCA PVP, ELASTICADO, SEMI PITILLO \n\n• POR PAQUETE VIENEN 9 UNIDADES, 2 40, 2 42, 2 44, 1 46, 1 48, 1 50\n• POR EMBALAJE VIENEN 54 UNIDADES, 6 PAQUETES DE 9 UNIDADES",
-   "imgs": [
-    "fotos/pmx3f5sxt-mx3f5vsj-0.jpg",
-    "fotos/pmx3f5sxt-mx3f5vsj-1.jpg"
    ],
    "imgCol": [
     "",
@@ -884,7 +827,7 @@
     "Fucsia"
    ],
    "badge": "",
-   "desc": "CONFECCIÓN PERUANA • impermeable por fuera y malla por dentro • gorro desmontable • reguladores en la cintura",
+   "desc": "IMPERMEABLE • MALLA POR EL INTERIOR • GORRO DESMONTABLE • REGULADOR EN LA CINTURA",
    "imgs": [
     "fotos/pmvhb2i1b-mx6irlbt-0.jpg",
     "fotos/pmvhb2i1b-mx6irlbt-1.jpg",
@@ -902,7 +845,8 @@
    "chart": "",
    "titleColor": "",
    "low": false,
-   "lowText": ""
+   "lowText": "",
+   "brand": "CONFECCIÓN PERUANA"
   },
   {
    "id": "pmvhaoowd",
@@ -933,16 +877,19 @@
     "Verde militar",
     "Burdeo",
     "Caqui",
-    "Verde limón"
+    "Verde limón",
+    "Gris"
    ],
    "badge": "",
-   "desc": "CORTAVIENTO DE PERÚ • por fuera impermeable y por dentro con malla • gorro desmontable • regulador en la cintura",
+   "desc": "IMPERMEABLE POR FUERA • MALLA POR DENTRO • BOLSILLO DELANTERO • GORRO DESMONTABLE • REGULADOR EN LA PARTE DE ABAJO • TALLA NORMAL",
    "imgs": [
-    "fotos/pmvhaoowd-mx6irlbt-0.jpg",
-    "fotos/pmvhaoowd-mx6irlbt-1.jpg",
-    "fotos/pmvhaoowd-mx6irlbt-2.jpg"
+    "fotos/pmvhaoowd-mxwjieo3-0.jpg",
+    "fotos/pmvhaoowd-mxwjieo3-1.jpg",
+    "fotos/pmvhaoowd-mxwjieo3-2.jpg",
+    "fotos/pmvhaoowd-mxwjieo3-3.jpg"
    ],
    "imgCol": [
+    "",
     "",
     "",
     ""
@@ -954,7 +901,8 @@
    "chart": "c1",
    "titleColor": "",
    "low": false,
-   "lowText": ""
+   "lowText": "",
+   "brand": "CONFECCIÓN PERUANA"
   },
   {
    "id": "pmvg6xl2w",
@@ -994,7 +942,7 @@
   {
    "id": "pmvg6tyo9",
    "soldOut": false,
-   "name": "JEANS PVP COD. 10110",
+   "name": "JEANS FLARE",
    "price": 12500,
    "dozen": 10000,
    "pack": 9500,
@@ -1012,7 +960,7 @@
    ],
    "colors": [],
    "badge": "Oferta",
-   "desc": "MARCA PVP, elasticado, flare",
+   "desc": "• POR PAQUETE 6 UND: 1 40, 1 42, 1 44, 1 46, 1 48, 1 50\n• POR EMBALAJE DE 48",
    "imgs": [
     "fotos/pmvg6tyo9-mx3cx7vz-0.jpg",
     "fotos/pmvg6tyo9-mx3cx7vz-1.jpg"
@@ -1024,7 +972,12 @@
    "midType": "paquete",
    "midSur": true,
    "midEleg": true,
-   "code": "10110"
+   "code": "10110",
+   "brand": "PVP",
+   "chart": "c1",
+   "titleColor": "",
+   "low": false,
+   "lowText": ""
   },
   {
    "id": "pmvg6h0wt",
@@ -1085,27 +1038,33 @@
     "Gris oscuro",
     "Camel",
     "Caqui",
-    "Verde militar"
+    "Verde militar",
+    "Gris"
    ],
    "badge": "",
-   "desc": "MARCA I-RUN, puño, cargo, material de gabardina",
+   "desc": "MATERIAL DE DRILL O GABARDINA • CARGO • TALLA NORMAL • PUÑO",
    "imgs": [
-    "fotos/pmvg5yxq3-mx3cx7vz-0.jpg",
-    "fotos/pmvg5yxq3-mx3cx7vz-1.jpg"
+    "fotos/pmvg5yxq3-mxwjieo3-0.jpg",
+    "fotos/pmvg5yxq3-mxwjieo3-1.jpg"
    ],
    "imgCol": [
     "",
-    "Gris oscuro"
+    ""
    ],
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": ""
+   "code": "",
+   "brand": "I-RUN",
+   "chart": "c1",
+   "titleColor": "",
+   "low": false,
+   "lowText": ""
   },
   {
    "id": "pmvcnmwvj",
    "soldOut": false,
-   "name": "JOGGER MILITAR COD. BP7002AM",
+   "name": "JOGGER MILITAR",
    "price": 12000,
    "dozen": 11000,
    "pack": 10500,
@@ -1127,10 +1086,10 @@
     "NEGRO 3"
    ],
    "badge": "",
-   "desc": "MARCA I-RUN, camuflado, puño, cargo",
+   "desc": "CAMUFLADO • PUÑO • CARGO • TALLA NORMAL • MATERIAL DE DRILL O GABARDINA",
    "imgs": [
-    "fotos/pmvcnmwvj-mx3cx7vz-0.jpg",
-    "fotos/pmvcnmwvj-mx3cx7vz-1.jpg"
+    "fotos/pmvcnmwvj-mxwjieo3-0.jpg",
+    "fotos/pmvcnmwvj-mxwjieo3-1.jpg"
    ],
    "imgCol": [
     "",
@@ -1139,7 +1098,12 @@
    "midType": "docena",
    "midSur": true,
    "midEleg": true,
-   "code": "BP7002AM"
+   "code": "BP7002AM",
+   "brand": "I-RUN",
+   "chart": "c1",
+   "titleColor": "",
+   "low": false,
+   "lowText": ""
   },
   {
    "id": "pmvchsol1",
